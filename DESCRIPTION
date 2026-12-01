@@ -1,0 +1,16 @@
+Package: practice
+Title: Research Compendium of the WildFinder Project
+Version: 0.0.0.9000
+Authors@R: 
+    person("Maude", "FENECH", , "fenechmaude@gmail.com", role = c("aut", "cre"))
+Description: This full package is awarded to you at the end of the CESAB formation. Provides code to retrieve and analyze the WWF WildFinder 
+    database.
+License: GPL (>= 3)
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    here,
+    utils
+Depends: 
+    ggplot2
