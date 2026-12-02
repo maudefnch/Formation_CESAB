@@ -28,3 +28,5 @@ Coming soon...
 ## Citation
 
 > Doe J (2024) Minimal structure of a research compendium.
+
+##Couou Maude
